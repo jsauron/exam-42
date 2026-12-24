@@ -10,3 +10,5 @@ My training exercises for the **42 School exams**, in C. Most exercises have sev
 - `ft_split`: split a string into words
 - `ft_list_remove_if`, `sort_list`: linked list manipulation
 - `moment`: human-readable durations
+
+<p align="center">Made with 🤍 by Jeanne Sauron</p>
